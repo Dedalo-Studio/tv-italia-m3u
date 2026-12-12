@@ -1,0 +1,5 @@
+# Le playlist devono restare LF anche con checkout su Windows:
+# TiviMate e' sensibile a CRLF/righe sporche.
+*.m3u text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
