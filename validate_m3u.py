@@ -7,6 +7,8 @@ Uso:
 Controlli (errori -> exit 1):
   * encoding UTF-8 valido, nessun BOM, nessun CR (solo LF);
   * prima riga esattamente #EXTM3U (attributi ammessi, es. url-tvg);
+  * nelle playlist complete (non "simple"): header con url-tvg HTTPS
+    valido (singola sorgente EPG XMLTV letta da TiviMate in automatico);
   * nessuna riga vuota, nessuno spazio finale;
   * ogni #EXTINF ha virgolette bilanciate, nome visualizzato non vuoto,
     attributi con virgolette chiuse e nessun attributo vuoto;
@@ -14,10 +16,15 @@ Controlli (errori -> exit 1):
     in mezzo), URL con schema valido e senza spazi/caratteri di controllo;
   * nessun URL orfano; tvg-id (se presente) univoci.
 Warning (non bloccanti): tvg-chno duplicato, group-title mancante nei file
-non-minimali, tvg-name assente (il nome visualizzato resta valido).
+non-minimali, tvg-name/tvg-id/tvg-logo assenti nei file non-minimali
+(senza logo/id il canale perde icona e associazione EPG su TiviMate).
 
-Importabile: validate_lines(lines, label) -> (errors, warnings) e'
-usata anche da update_m3u.py prima di sovrascrivere gli output.
+Report: per ogni file viene stampata la copertura (% canali con tvg-logo
+e con tvg-id valorizzati) con l'elenco dei canali ancora scoperti.
+
+Importabile: validate_lines(lines, label) -> (errors, warnings),
+coverage_report(lines) -> dict, validate_file() -> (errors, warnings,
+canali, copertura). Usati anche da update_m3u.py e dai test.
 """
 
 import re
@@ -83,6 +90,11 @@ def check_extinf(line: str, lineno: int, errors: list[str], warnings: list[str],
         seen_chno[chno] = lineno
     if not is_simple and "group-title" not in attrs:
         warnings.append(f"riga {lineno}: group-title assente")
+    if not is_simple:
+        if not tvg_id:
+            warnings.append(f"riga {lineno}: tvg-id assente ({name}) - niente EPG")
+        if not attrs.get("tvg-logo", "").strip():
+            warnings.append(f"riga {lineno}: tvg-logo assente ({name}) - niente icona")
 
 
 def validate_lines(lines: list[str], label: str = "") -> tuple[list[str], list[str]]:
@@ -97,6 +109,20 @@ def validate_lines(lines: list[str], label: str = "") -> tuple[list[str], list[s
         errors.append(f"{label}: la prima riga deve iniziare con #EXTM3U (trovata: {lines[0][:40]!r})")
     elif lines[0].count('"') % 2 == 1:
         errors.append(f"{label}: virgolette non bilanciate nell'header #EXTM3U")
+    if lines[0].startswith("#EXTM3U") and not is_simple:
+        # Playlist completa: TiviMate (anche gratuita) carica l'EPG solo
+        # se l'header dichiara una singola sorgente XMLTV valida.
+        header_attrs: dict[str, str] = {}
+        for am in ATTR_RE.finditer(lines[0]):
+            key = am.group(1).lower()
+            header_attrs.setdefault(key, am.group(2) if am.group(2) is not None else (am.group(3) or ""))
+        for attr in ("url-tvg", "x-tvg-url"):
+            value = header_attrs.get(attr, "")
+            if attr == "url-tvg" and not re.match(r"^https://\S+$", value):
+                errors.append(f"{label}: header #EXTM3U senza url-tvg HTTPS valido "
+                              f"(trovato: {value!r}) - EPG non caricata in automatico")
+            elif attr == "x-tvg-url" and value and not re.match(r"^https://\S+$", value):
+                errors.append(f"{label}: x-tvg-url non valido: {value!r}")
 
     seen_ids: dict[str, int] = {}
     seen_chno: dict[str, int] = {}
@@ -141,7 +167,56 @@ def validate_lines(lines: list[str], label: str = "") -> tuple[list[str], list[s
     return errors, warnings
 
 
-def validate_file(path: Path) -> tuple[list[str], list[str], int]:
+def coverage_report(lines: list[str]) -> dict:
+    """Copertura logo/id: {totale, con_logo, con_tvg_id, senza_logo[], senza_tvg_id[]}."""
+    totale = con_logo = con_id = 0
+    senza_logo: list[str] = []
+    senza_id: list[str] = []
+    for raw_line in lines:
+        line = raw_line.rstrip("\r")
+        if not line.startswith("#EXTINF"):
+            continue
+        totale += 1
+        m = re.match(r"^#EXTINF:-?\d+(?:\s+(.*)|,(.*))?$", line)
+        rest = ""
+        if m:
+            if m.group(1) is not None:
+                rest = m.group(1)
+            elif m.group(2) is not None:
+                rest = "," + m.group(2)
+        name = split_extinf_name(rest).strip() or f"riga canale {totale}"
+        attrs_part = rest[:len(rest) - len(split_extinf_name(rest))].rstrip(",") \
+            if "," in rest else rest
+        attrs: dict[str, str] = {}
+        for am in ATTR_RE.finditer(attrs_part):
+            key = am.group(1).lower()
+            attrs.setdefault(key, am.group(2) if am.group(2) is not None else (am.group(3) or ""))
+        if attrs.get("tvg-logo", "").strip():
+            con_logo += 1
+        else:
+            senza_logo.append(name)
+        if attrs.get("tvg-id", "").strip():
+            con_id += 1
+        else:
+            senza_id.append(name)
+    return {"totale": totale, "con_logo": con_logo, "con_tvg_id": con_id,
+            "senza_logo": senza_logo, "senza_tvg_id": senza_id}
+
+
+def format_coverage(cov: dict) -> str:
+    totale = cov["totale"]
+    def pct(n: int) -> str:
+        return f"{(100.0 * n / totale):.1f}%" if totale else "n/a"
+    text = (f"copertura logo: {cov['con_logo']}/{totale} ({pct(cov['con_logo'])}), "
+            f"tvg-id: {cov['con_tvg_id']}/{totale} ({pct(cov['con_tvg_id'])})")
+    if cov["senza_logo"]:
+        text += f"; senza logo: {', '.join(cov['senza_logo'])}"
+    if cov["senza_tvg_id"]:
+        text += f"; senza tvg-id: {', '.join(cov['senza_tvg_id'])}"
+    return text
+
+
+def validate_file(path: Path) -> tuple[list[str], list[str], int, dict]:
     errors: list[str] = []
     warnings: list[str] = []
     raw = path.read_bytes()
@@ -153,7 +228,7 @@ def validate_file(path: Path) -> tuple[list[str], list[str], int]:
         text = raw.decode("utf-8")
     except UnicodeDecodeError as exc:
         errors.append(f"Decodifica UTF-8 fallita: {exc}")
-        return errors, warnings, 0
+        return errors, warnings, 0, coverage_report([])
     lines = text.split("\n")
     if lines and lines[-1] == "":
         lines.pop()  # newline finale singolo: atteso
@@ -161,7 +236,7 @@ def validate_file(path: Path) -> tuple[list[str], list[str], int]:
     errors.extend(errs)
     warnings.extend(warns)
     channels = sum(1 for l in lines if l.startswith("#EXTINF"))
-    return errors, warnings, channels
+    return errors, warnings, channels, coverage_report(lines)
 
 
 def main(argv: list[str]) -> int:
@@ -174,13 +249,18 @@ def main(argv: list[str]) -> int:
             print(f"[validate_m3u] ERRORE {label}: file non trovato")
             failed = True
             continue
-        errors, warnings, channels = validate_file(path)
+        errors, warnings, channels, cov = validate_file(path)
         for w in warnings:
             print(f"[validate_m3u] WARNING {label}: {w}")
         for e in errors:
             print(f"[validate_m3u] ERRORE {label}: {e}")
         print(f"[validate_m3u] {label}: {channels} canali, "
               f"{len(errors)} errori, {len(warnings)} warning")
+        if "simple" in label.lower():
+            print(f"[validate_m3u] {label}: playlist minimale per design "
+                  f"(niente EPG/loghi): copertura n/a")
+        else:
+            print(f"[validate_m3u] {label}: {format_coverage(cov)}")
         if errors:
             failed = True
     print("[validate_m3u] ESITO: " + ("ERRORE" if failed else "OK"))

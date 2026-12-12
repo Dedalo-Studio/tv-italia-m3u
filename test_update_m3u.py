@@ -4,7 +4,7 @@
 import unittest
 
 from update_m3u import convert_playlist_text
-from validate_m3u import validate_lines
+from validate_m3u import coverage_report, format_coverage, validate_lines
 
 SOURCE = "﻿" + "\r\n".join([
     '#EXTM3U url-tvg="https://example.com/epg.xml"',
@@ -55,6 +55,8 @@ class ConvertTests(unittest.TestCase):
     def test_header_is_first_line(self):
         self.assertTrue(self.list_lines[0].startswith("#EXTM3U"))
         self.assertIn('url-tvg="https://example.com/epg.xml"', self.list_lines[0])
+        # stesso XMLTV anche come x-tvg-url (compatibilita' player alternativi)
+        self.assertIn('x-tvg-url="https://example.com/epg.xml"', self.list_lines[0])
 
     def test_dash_one_duration_accepted(self):
         self.assertIn('tvg-id="rai-1"', self.text)
@@ -103,6 +105,60 @@ class ConvertTests(unittest.TestCase):
         errors, _ = validate_lines(lines, "list.m3u")
         self.assertEqual(errors, [])
 
+    def test_epg_alignment_and_logo_from_epg(self):
+        # XMLTV con id in stile "Rai1.it": il tvg-id sorgente diverso viene
+        # riscritto con l'id EPG esatto e il logo arriva dall'icona EPG.
+        epg = (
+            '<?xml version="1.0" encoding="UTF-8"?>'
+            "<tv>"
+            '<channel id="Rai1.it"><display-name>Rai 1</display-name>'
+            '<icon src="https://example.com/logo/rai1.png"/></channel>'
+            '<channel id="Canale5.it"><display-name>Canale 5</display-name>'
+            '<icon src="https://example.com/logo/c5.png"/></channel>'
+            "</tv>"
+        )
+        src = "\n".join([
+            '#EXTM3U url-tvg="https://example.com/epg.xml"',
+            '#EXTINF:1 tvg-id="rai-1" tvg-name="Rai 1" group-title="rai", Rai 1',
+            "https://example.com/rai1.m3u8",
+            '#EXTINF:5 tvg-id="sbagliato" tvg-name="Canale 5" group-title="mediaset", Canale 5',
+            "https://example.com/c5.m3u8",
+            '#EXTINF:99 tvg-id="mistero" group-title="x", Mistero',
+            "https://example.com/mistero.m3u8",
+        ])
+        lines, _simple, stats = convert_playlist_text(src, epg)
+        text = "\n".join(lines)
+        self.assertIn('tvg-id="Rai1.it"', text)
+        self.assertIn('tvg-id="Canale5.it"', text)
+        self.assertIn('tvg-logo="https://example.com/logo/rai1.png"', text)
+        self.assertIn('tvg-logo="https://example.com/logo/c5.png"', text)
+        self.assertEqual(stats.get("tvg_id_allineato_epg"), 2)
+        self.assertEqual(stats.get("logo_da_epg"), 2)
+        self.assertEqual(stats.get("canali_con_logo"), 2)
+        self.assertEqual(stats.get("canali_con_tvg_id"), 3)
+        # il canale fuori EPG resta, ma viene elencato come scoperto
+        self.assertEqual(stats.get("id_senza_epg_nomi"), ["Mistero"])
+        self.assertEqual(stats.get("senza_logo_nomi"), ["Mistero"])
+        errors, _ = validate_lines(lines, "list.m3u")
+        self.assertEqual(errors, [])
+
+    def test_logo_fallback_table_and_non_https_logo(self):
+        src = "\n".join([
+            "#EXTM3U",
+            '#EXTINF:1 tvg-id="rai-1" group-title="rai", Rai 1',
+            "https://example.com/rai1.m3u8",
+            '#EXTINF:2 tvg-id="rai-2" tvg-logo="logo-relativo.png" group-title="rai", Rai 2',
+            "https://example.com/rai2.m3u8",
+        ])
+        lines, _simple, stats = convert_playlist_text(src)
+        text = "\n".join(lines)
+        self.assertIn("channels/217/logo", text)  # fallback per rai-1
+        self.assertIn("channels/218/logo", text)  # fallback per rai-2 (logo relativo scartato)
+        self.assertNotIn("logo-relativo", text)
+        self.assertEqual(stats.get("logo_da_fallback"), 2)
+        self.assertEqual(stats.get("logo_non_https_scartato"), 1)
+        self.assertEqual(stats.get("senza_logo_nomi"), [])
+
     def test_outputs_pass_validation(self):
         for label, lines in (("list.m3u", self.list_lines), ("simple.m3u", self.simple_lines)):
             errors, _warnings = validate_lines(lines, label)
@@ -124,6 +180,41 @@ class ValidatorTests(unittest.TestCase):
         ok = ["#EXTM3U", "#EXTINF:-1,Canale", "https://e.com/a.m3u8"]
         errors, _ = validate_lines(ok, "simple.m3u")
         self.assertEqual(errors, [])
+
+    def test_rejects_header_without_epg(self):
+        # Playlist completa senza url-tvg: TiviMate non caricherebbe l'EPG.
+        no_epg = [
+            "#EXTM3U",
+            '#EXTINF:-1 tvg-id="x" tvg-logo="https://e.com/x.png",Canale X',
+            "https://e.com/a.m3u8",
+        ]
+        errors, _ = validate_lines(no_epg, "list.m3u")
+        self.assertTrue(any("url-tvg" in e for e in errors))
+        with_epg = [
+            '#EXTM3U url-tvg="https://e.com/epg.xml" x-tvg-url="https://e.com/epg.xml"',
+            '#EXTINF:-1 tvg-id="x" tvg-logo="https://e.com/x.png",Canale X',
+            "https://e.com/a.m3u8",
+        ]
+        errors, _ = validate_lines(with_epg, "list.m3u")
+        self.assertEqual(errors, [])
+
+    def test_coverage_report(self):
+        lines = [
+            '#EXTM3U url-tvg="https://e.com/epg.xml"',
+            '#EXTINF:-1 tvg-id="a" tvg-logo="https://e.com/a.png" group-title="g",Canale A',
+            "https://e.com/a.m3u8",
+            '#EXTINF:-1 group-title="g",Canale B',
+            "https://e.com/b.m3u8",
+        ]
+        cov = coverage_report(lines)
+        self.assertEqual(cov["totale"], 2)
+        self.assertEqual(cov["con_logo"], 1)
+        self.assertEqual(cov["con_tvg_id"], 1)
+        self.assertEqual(cov["senza_logo"], ["Canale B"])
+        self.assertEqual(cov["senza_tvg_id"], ["Canale B"])
+        report = format_coverage(cov)
+        self.assertIn("50.0%", report)
+        self.assertIn("Canale B", report)
 
     def test_rejects_missing_header(self):
         errors, _ = validate_lines(['#EXTINF:-1,Canale', "https://e.com/a.m3u8"], "list.m3u")

@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://tvit.leicaflorianrobert.dev/epg/list.xml"
+#EXTM3U url-tvg="https://tvit.leicaflorianrobert.dev/epg/list.xml" x-tvg-url="https://tvit.leicaflorianrobert.dev/epg/list.xml"
 #EXTINF:-1 tvg-chno="1" tvg-id="rai-1" tvg-name="Rai 1" tvg-logo="https://api.superguidatv.it/v1/channels/217/logo?width=120&theme=dark" group-title="rai",Rai 1
 https://tvit.leicaflorianrobert.dev/rai/rai-1/stream.m3u8
 #EXTINF:-1 tvg-chno="2" tvg-id="rai-2" tvg-name="Rai 2" tvg-logo="https://api.superguidatv.it/v1/channels/218/logo?width=120&theme=dark" group-title="rai",Rai 2
