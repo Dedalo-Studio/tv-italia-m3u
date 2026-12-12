@@ -1,145 +1,97 @@
 #EXTM3U url-tvg="https://tvit.leicaflorianrobert.dev/epg/list.xml"
-#EXTINF:-1 tvg-chno="1" tvg-id="rai-1" tvg-name="Rai 1" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/217/logo?width=120&theme=dark" radio="" group-title="rai", Rai 1
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="1" tvg-id="rai-1" tvg-name="Rai 1" tvg-logo="https://api.superguidatv.it/v1/channels/217/logo?width=120&theme=dark" group-title="rai",Rai 1
 https://tvit.leicaflorianrobert.dev/rai/rai-1/stream.m3u8
-#EXTINF:-1 tvg-chno="2" tvg-id="rai-2" tvg-name="Rai 2" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/218/logo?width=120&theme=dark" radio="" group-title="rai", Rai 2
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="2" tvg-id="rai-2" tvg-name="Rai 2" tvg-logo="https://api.superguidatv.it/v1/channels/218/logo?width=120&theme=dark" group-title="rai",Rai 2
 https://tvit.leicaflorianrobert.dev/rai/rai-2/stream.m3u8
-#EXTINF:-1 tvg-chno="3" tvg-id="rai-3" tvg-name="Rai 3" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/219/logo?width=120&theme=dark" radio="" group-title="rai", Rai 3
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="3" tvg-id="rai-3" tvg-name="Rai 3" tvg-logo="https://api.superguidatv.it/v1/channels/219/logo?width=120&theme=dark" group-title="rai",Rai 3
 https://tvit.leicaflorianrobert.dev/rai/rai-3/stream.m3u8
-#EXTINF:-1 tvg-chno="4" tvg-id="rete-4" tvg-name="Rete 4" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/189/logo?width=120&theme=dark" radio="" group-title="mediaset", Rete 4
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="4" tvg-id="rete-4" tvg-name="Rete 4" tvg-logo="https://api.superguidatv.it/v1/channels/189/logo?width=120&theme=dark" group-title="mediaset",Rete 4
 https://tvit.leicaflorianrobert.dev/mediaset/rete-4/stream.m3u8
-#EXTINF:-1 tvg-chno="5" tvg-id="canale-5" tvg-name="Canale 5" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/187/logo?width=120&theme=dark" radio="" group-title="mediaset", Canale 5
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="5" tvg-id="canale-5" tvg-name="Canale 5" tvg-logo="https://api.superguidatv.it/v1/channels/187/logo?width=120&theme=dark" group-title="mediaset",Canale 5
 https://tvit.leicaflorianrobert.dev/mediaset/canale-5/stream.m3u8
-#EXTINF:-1 tvg-chno="6" tvg-id="italia-1" tvg-name="Italia 1" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/188/logo?width=120&theme=dark" radio="" group-title="mediaset", Italia 1
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="6" tvg-id="italia-1" tvg-name="Italia 1" tvg-logo="https://api.superguidatv.it/v1/channels/188/logo?width=120&theme=dark" group-title="mediaset",Italia 1
 https://tvit.leicaflorianrobert.dev/mediaset/italia-1/stream.m3u8
-#EXTINF:-1 tvg-chno="7" tvg-id="la7" tvg-name="La7" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/253/logo?width=120&theme=dark" radio="" group-title="la7", La7
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="7" tvg-id="la7" tvg-name="La7" tvg-logo="https://api.superguidatv.it/v1/channels/253/logo?width=120&theme=dark" group-title="la7",La7
 https://tvit.leicaflorianrobert.dev/la7/la7/stream.m3u8
-#EXTINF:-1 tvg-chno="8" tvg-id="tv8" tvg-name="TV8" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/237/logo?width=120&theme=dark" radio="" group-title="sky", TV8
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="8" tvg-id="tv8" tvg-name="TV8" tvg-logo="https://api.superguidatv.it/v1/channels/237/logo?width=120&theme=dark" group-title="sky",TV8
 https://tvit.leicaflorianrobert.dev/sky/tv8/stream.m3u8
-#EXTINF:-1 tvg-chno="9" tvg-id="nove" tvg-name="Nove" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/238/logo?width=120&theme=dark" radio="" group-title="discovery", Nove
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="9" tvg-id="nove" tvg-name="Nove" tvg-logo="https://api.superguidatv.it/v1/channels/238/logo?width=120&theme=dark" group-title="discovery",Nove
 https://tvit.leicaflorianrobert.dev/discovery/nove/stream.m3u8
-#EXTINF:-1 tvg-chno="20" tvg-id="20" tvg-name="20" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/443/logo?width=120&theme=dark" radio="" group-title="mediaset", Mediaset 20
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="20" tvg-id="20" tvg-name="20" tvg-logo="https://api.superguidatv.it/v1/channels/443/logo?width=120&theme=dark" group-title="mediaset",Mediaset 20
 https://tvit.leicaflorianrobert.dev/mediaset/20/stream.m3u8
-#EXTINF:-1 tvg-chno="21" tvg-id="rai-4" tvg-name="Rai 4" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/220/logo?width=120&theme=dark" radio="" group-title="rai", Rai 4
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="21" tvg-id="rai-4" tvg-name="Rai 4" tvg-logo="https://api.superguidatv.it/v1/channels/220/logo?width=120&theme=dark" group-title="rai",Rai 4
 https://tvit.leicaflorianrobert.dev/rai/rai-4/stream.m3u8
-#EXTINF:-1 tvg-chno="22" tvg-id="iris" tvg-name="Iris" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/192/logo?width=120&theme=dark" radio="" group-title="mediaset", Iris
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="22" tvg-id="iris" tvg-name="Iris" tvg-logo="https://api.superguidatv.it/v1/channels/192/logo?width=120&theme=dark" group-title="mediaset",Iris
 https://tvit.leicaflorianrobert.dev/mediaset/iris/stream.m3u8
-#EXTINF:-1 tvg-chno="23" tvg-id="rai-5" tvg-name="Rai 5" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/221/logo?width=120&theme=dark" radio="" group-title="rai", Rai 5
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="23" tvg-id="rai-5" tvg-name="Rai 5" tvg-logo="https://api.superguidatv.it/v1/channels/221/logo?width=120&theme=dark" group-title="rai",Rai 5
 https://tvit.leicaflorianrobert.dev/rai/rai-5/stream.m3u8
-#EXTINF:-1 tvg-chno="24" tvg-id="rai-movie" tvg-name="Rai Movie" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/229/logo?width=120&theme=dark" radio="" group-title="rai", Rai Movie
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="24" tvg-id="rai-movie" tvg-name="Rai Movie" tvg-logo="https://api.superguidatv.it/v1/channels/229/logo?width=120&theme=dark" group-title="rai",Rai Movie
 https://tvit.leicaflorianrobert.dev/rai/rai-movie/stream.m3u8
-#EXTINF:-1 tvg-chno="25" tvg-id="rai-premium" tvg-name="Rai Premium" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/225/logo?width=120&theme=dark" radio="" group-title="rai", Rai Premium
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="25" tvg-id="rai-premium" tvg-name="Rai Premium" tvg-logo="https://api.superguidatv.it/v1/channels/225/logo?width=120&theme=dark" group-title="rai",Rai Premium
 https://tvit.leicaflorianrobert.dev/rai/rai-premium/stream.m3u8
-#EXTINF:-1 tvg-chno="26" tvg-id="cielo" tvg-name="Cielo" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/239/logo?width=120&theme=dark" radio="" group-title="sky", Cielo
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="26" tvg-id="cielo" tvg-name="Cielo" tvg-logo="https://api.superguidatv.it/v1/channels/239/logo?width=120&theme=dark" group-title="sky",Cielo
 https://tvit.leicaflorianrobert.dev/sky/cielo/stream.m3u8
-#EXTINF:-1 tvg-chno="27" tvg-id="twenty-seven" tvg-name="Twenty Seven" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/601/logo?width=120&theme=dark" radio="" group-title="mediaset", Twenty Seven
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="27" tvg-id="twenty-seven" tvg-name="Twenty Seven" tvg-logo="https://api.superguidatv.it/v1/channels/601/logo?width=120&theme=dark" group-title="mediaset",Twenty Seven
 https://tvit.leicaflorianrobert.dev/mediaset/twenty-seven/stream.m3u8
-#EXTINF:-1 tvg-chno="29" tvg-id="la7-cinema" tvg-name="La7 Cinema" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/254/logo?width=120&theme=dark" radio="" group-title="la7", La7 Cinema
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="29" tvg-id="la7-cinema" tvg-name="La7 Cinema" tvg-logo="https://api.superguidatv.it/v1/channels/254/logo?width=120&theme=dark" group-title="la7",La7 Cinema
 https://tvit.leicaflorianrobert.dev/la7/la7-cinema/stream.m3u8
-#EXTINF:-1 tvg-chno="30" tvg-id="la-5" tvg-name="La 5" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/190/logo?width=120&theme=dark" radio="" group-title="mediaset", La 5
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="30" tvg-id="la-5" tvg-name="La 5" tvg-logo="https://api.superguidatv.it/v1/channels/190/logo?width=120&theme=dark" group-title="mediaset",La 5
 https://tvit.leicaflorianrobert.dev/mediaset/la-5/stream.m3u8
-#EXTINF:-1 tvg-chno="31" tvg-id="real-time" tvg-name="Real Time" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/255/logo?width=120&theme=dark" radio="" group-title="discovery", Real Time
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="31" tvg-id="real-time" tvg-name="Real Time" tvg-logo="https://api.superguidatv.it/v1/channels/255/logo?width=120&theme=dark" group-title="discovery",Real Time
 https://tvit.leicaflorianrobert.dev/discovery/real-time/stream.m3u8
-#EXTINF:-1 tvg-chno="34" tvg-id="cine34" tvg-name="Cine34" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/574/logo?width=120&theme=dark" radio="" group-title="mediaset", Cine34
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="34" tvg-id="cine34" tvg-name="Cine34" tvg-logo="https://api.superguidatv.it/v1/channels/574/logo?width=120&theme=dark" group-title="mediaset",Cine34
 https://tvit.leicaflorianrobert.dev/mediaset/cine34/stream.m3u8
-#EXTINF:-1 tvg-chno="35" tvg-id="focus" tvg-name="Focus" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/249/logo?width=120&theme=dark" radio="" group-title="mediaset", Focus
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="35" tvg-id="focus" tvg-name="Focus" tvg-logo="https://api.superguidatv.it/v1/channels/249/logo?width=120&theme=dark" group-title="mediaset",Focus
 https://tvit.leicaflorianrobert.dev/mediaset/focus/stream.m3u8
-#EXTINF:-1 tvg-chno="37" tvg-id="warner-tv" tvg-name="Warner TV" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/1344181813/logo?width=120&theme=dark" radio="" group-title="discovery", Warner TV
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="37" tvg-id="warner-tv" tvg-name="Warner TV" tvg-logo="https://api.superguidatv.it/v1/channels/1344181813/logo?width=120&theme=dark" group-title="discovery",Warner TV
 https://tvit.leicaflorianrobert.dev/discovery/warner-tv/stream.m3u8
-#EXTINF:-1 tvg-chno="38" tvg-id="giallo" tvg-name="Giallo" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/244/logo?width=120&theme=dark" radio="" group-title="discovery", Giallo
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="38" tvg-id="giallo" tvg-name="Giallo" tvg-logo="https://api.superguidatv.it/v1/channels/244/logo?width=120&theme=dark" group-title="discovery",Giallo
 https://tvit.leicaflorianrobert.dev/discovery/giallo/stream.m3u8
-#EXTINF:-1 tvg-chno="39" tvg-id="top-crime" tvg-name="Top Crime" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/193/logo?width=120&theme=dark" radio="" group-title="mediaset", Top Crime
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="39" tvg-id="top-crime" tvg-name="Top Crime" tvg-logo="https://api.superguidatv.it/v1/channels/193/logo?width=120&theme=dark" group-title="mediaset",Top Crime
 https://tvit.leicaflorianrobert.dev/mediaset/top-crime/stream.m3u8
-#EXTINF:-1 tvg-chno="40" tvg-id="boing" tvg-name="Boing" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/195/logo?width=120&theme=dark" radio="" group-title="mediaset", Boing
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="40" tvg-id="boing" tvg-name="Boing" tvg-logo="https://api.superguidatv.it/v1/channels/195/logo?width=120&theme=dark" group-title="mediaset",Boing
 https://tvit.leicaflorianrobert.dev/mediaset/boing/stream.m3u8
-#EXTINF:-1 tvg-chno="41" tvg-id="k2" tvg-name="K2" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/245/logo?width=120&theme=dark" radio="" group-title="discovery", K2
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="41" tvg-id="k2" tvg-name="K2" tvg-logo="https://api.superguidatv.it/v1/channels/245/logo?width=120&theme=dark" group-title="discovery",K2
 https://tvit.leicaflorianrobert.dev/discovery/k2/stream.m3u8
-#EXTINF:-1 tvg-chno="42" tvg-id="rai-gulp" tvg-name="Rai Gulp" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/228/logo?width=120&theme=dark" radio="" group-title="rai", Rai Gulp
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="42" tvg-id="rai-gulp" tvg-name="Rai Gulp" tvg-logo="https://api.superguidatv.it/v1/channels/228/logo?width=120&theme=dark" group-title="rai",Rai Gulp
 https://tvit.leicaflorianrobert.dev/rai/rai-gulp/stream.m3u8
-#EXTINF:-1 tvg-chno="43" tvg-id="rai-yoyo" tvg-name="Rai Yoyo" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/227/logo?width=120&theme=dark" radio="" group-title="rai", Rai Yoyo
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="43" tvg-id="rai-yoyo" tvg-name="Rai Yoyo" tvg-logo="https://api.superguidatv.it/v1/channels/227/logo?width=120&theme=dark" group-title="rai",Rai Yoyo
 https://tvit.leicaflorianrobert.dev/rai/rai-yoyo/stream.m3u8
-#EXTINF:-1 tvg-chno="44" tvg-id="frisbee" tvg-name="Frisbee" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/246/logo?width=120&theme=dark" radio="" group-title="discovery", Frisbee
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="44" tvg-id="frisbee" tvg-name="Frisbee" tvg-logo="https://api.superguidatv.it/v1/channels/246/logo?width=120&theme=dark" group-title="discovery",Frisbee
 https://tvit.leicaflorianrobert.dev/discovery/frisbee/stream.m3u8
-#EXTINF:-1 tvg-chno="46" tvg-id="cartoonito" tvg-name="Cartoonito" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/196/logo?width=120&theme=dark" radio="" group-title="mediaset", Cartoonito
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="46" tvg-id="cartoonito" tvg-name="Cartoonito" tvg-logo="https://api.superguidatv.it/v1/channels/196/logo?width=120&theme=dark" group-title="mediaset",Cartoonito
 https://tvit.leicaflorianrobert.dev/mediaset/cartoonito/stream.m3u8
-#EXTINF:-1 tvg-chno="48" tvg-id="rainews24" tvg-name="RaiNews24" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/222/logo?width=120&theme=dark" radio="" group-title="rai", Rai News 24
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="48" tvg-id="rainews24" tvg-name="RaiNews24" tvg-logo="https://api.superguidatv.it/v1/channels/222/logo?width=120&theme=dark" group-title="rai",Rai News 24
 https://tvit.leicaflorianrobert.dev/rai/rainews24/stream.m3u8
-#EXTINF:-1 tvg-chno="49" tvg-id="italia-2" tvg-name="Italia 2" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/191/logo?width=120&theme=dark" radio="" group-title="mediaset", Italia 2
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="49" tvg-id="italia-2" tvg-name="Italia 2" tvg-logo="https://api.superguidatv.it/v1/channels/191/logo?width=120&theme=dark" group-title="mediaset",Italia 2
 https://tvit.leicaflorianrobert.dev/mediaset/italia-2/stream.m3u8
-#EXTINF:-1 tvg-chno="51" tvg-id="tgcom24" tvg-name="Tgcom24" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/197/logo?width=120&theme=dark" radio="" group-title="mediaset", Tgcom 24
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="51" tvg-id="tgcom24" tvg-name="Tgcom24" tvg-logo="https://api.superguidatv.it/v1/channels/197/logo?width=120&theme=dark" group-title="mediaset",Tgcom 24
 https://tvit.leicaflorianrobert.dev/mediaset/tgcom24/stream.m3u8
-#EXTINF:-1 tvg-chno="52" tvg-id="dmax" tvg-name="DMAX" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/256/logo?width=120&theme=dark" radio="" group-title="discovery", DMAX
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="52" tvg-id="dmax" tvg-name="DMAX" tvg-logo="https://api.superguidatv.it/v1/channels/256/logo?width=120&theme=dark" group-title="discovery",DMAX
 https://tvit.leicaflorianrobert.dev/discovery/dmax/stream.m3u8
-#EXTINF:-1 tvg-chno="54" tvg-id="rai-storia" tvg-name="Rai Storia" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/226/logo?width=120&theme=dark" radio="" group-title="rai", Rai Storia
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="54" tvg-id="rai-storia" tvg-name="Rai Storia" tvg-logo="https://api.superguidatv.it/v1/channels/226/logo?width=120&theme=dark" group-title="rai",Rai Storia
 https://tvit.leicaflorianrobert.dev/rai/rai-storia/stream.m3u8
-#EXTINF:-1 tvg-chno="55" tvg-id="mediaset-extra" tvg-name="Mediaset Extra" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/194/logo?width=120&theme=dark" radio="" group-title="mediaset", Mediaset Extra
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="55" tvg-id="mediaset-extra" tvg-name="Mediaset Extra" tvg-logo="https://api.superguidatv.it/v1/channels/194/logo?width=120&theme=dark" group-title="mediaset",Mediaset Extra
 https://tvit.leicaflorianrobert.dev/mediaset/mediaset-extra/stream.m3u8
-#EXTINF:-1 tvg-chno="57" tvg-id="italiana" tvg-name="Italiana" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/230/logo?width=120&theme=dark" radio="" group-title="rai", Italiana
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="57" tvg-id="italiana" tvg-name="Italiana" tvg-logo="https://api.superguidatv.it/v1/channels/230/logo?width=120&theme=dark" group-title="rai",Italiana
 https://tvit.leicaflorianrobert.dev/rai/italiana/stream.m3u8
-#EXTINF:-1 tvg-chno="58" tvg-id="rai-sport-hd" tvg-name="Rai Sport + HD" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/223/logo?width=120&theme=dark" radio="" group-title="rai", Rai Sport
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="58" tvg-id="rai-sport-hd" tvg-name="Rai Sport + HD" tvg-logo="https://api.superguidatv.it/v1/channels/223/logo?width=120&theme=dark" group-title="rai",Rai Sport
 https://tvit.leicaflorianrobert.dev/rai/rai-sport-hd/stream.m3u8
-#EXTINF:-1 tvg-chno="60" tvg-id="sportitalia-solocalcio" tvg-name="Sportitalia Solocalcio" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/54/logo?width=120&theme=dark" radio="" group-title="sportitalia", Sportitalia Solocalcio
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="60" tvg-id="sportitalia-solocalcio" tvg-name="Sportitalia Solocalcio" tvg-logo="https://api.superguidatv.it/v1/channels/54/logo?width=120&theme=dark" group-title="sportitalia",Sportitalia Solocalcio
 https://tvit.leicaflorianrobert.dev/sportitalia/sportitalia-solocalcio/stream.m3u8
-#EXTINF:-1 tvg-chno="60" tvg-id="sportitalia" tvg-name="Sportitalia" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/54/logo?width=120&theme=dark" radio="" group-title="sportitalia", Sportitalia
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="60" tvg-id="sportitalia" tvg-name="Sportitalia" tvg-logo="https://api.superguidatv.it/v1/channels/54/logo?width=120&theme=dark" group-title="sportitalia",Sportitalia
 https://tvit.leicaflorianrobert.dev/sportitalia/sportitalia/stream.m3u8
-#EXTINF:-1 tvg-chno="66" tvg-id="radio-105" tvg-name="Radio 105" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/460/logo?width=120&theme=dark" radio="" group-title="mediaset", Radio 105
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="66" tvg-id="radio-105" tvg-name="Radio 105" tvg-logo="https://api.superguidatv.it/v1/channels/460/logo?width=120&theme=dark" group-title="mediaset",Radio 105
 https://tvit.leicaflorianrobert.dev/mediaset/radio-105/stream.m3u8
-#EXTINF:-1 tvg-chno="67" tvg-id="r101" tvg-name="R101" tvg-shift="" tvg-logo="https://api.superguidatv.it/v1/channels/463/logo?width=120&theme=dark" radio="" group-title="mediaset", Radio 101
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="67" tvg-id="r101" tvg-name="R101" tvg-logo="https://api.superguidatv.it/v1/channels/463/logo?width=120&theme=dark" group-title="mediaset",Radio 101
 https://tvit.leicaflorianrobert.dev/mediaset/r101/stream.m3u8
-#EXTINF:-1 tvg-chno="99" tvg-id="protv" tvg-name="protv" tvg-shift="" tvg-logo="https://cmero-ott-images-avod.ssl.cdn.cra.cz/rx/23daa37d-7b69-41ab-90ab-383cc67f3c05.png?default=b507a3ad-e712-494d-9667-5274d0c05bca" radio="" group-title="protv", Pro TV
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="99" tvg-id="protv" tvg-name="protv" tvg-logo="https://cmero-ott-images-avod.ssl.cdn.cra.cz/rx/23daa37d-7b69-41ab-90ab-383cc67f3c05.png?default=b507a3ad-e712-494d-9667-5274d0c05bca" group-title="protv",Pro TV
 https://tvit.leicaflorianrobert.dev/protv/protv/stream.m3u8
-#EXTINF:-1 tvg-chno="100" tvg-id="antena1" tvg-name="antena1" tvg-shift="" tvg-logo="https://assets.antenaplay.ro/2022/10/20/6fiwx2Ydv5JBEsCShluH.png" radio="" group-title="antena", Antena 1
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="100" tvg-id="antena1" tvg-name="antena1" tvg-logo="https://assets.antenaplay.ro/2022/10/20/6fiwx2Ydv5JBEsCShluH.png" group-title="antena",Antena 1
 https://tvit.leicaflorianrobert.dev/antena/antena1/stream.m3u8
-#EXTINF:-1 tvg-chno="101" tvg-id="comedy-play" tvg-name="comedy-play" tvg-shift="" tvg-logo="https://assets.antenaplay.ro/2023/04/13/AUZDYJFeAKhziBVlUWTK.png" radio="" group-title="antena", Comedy Play
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="101" tvg-id="comedy-play" tvg-name="comedy-play" tvg-logo="https://assets.antenaplay.ro/2023/04/13/AUZDYJFeAKhziBVlUWTK.png" group-title="antena",Comedy Play
 https://tvit.leicaflorianrobert.dev/antena/comedy-play/stream.m3u8
-#EXTINF:-1 tvg-chno="102" tvg-id="antena-monden" tvg-name="antena-monden" tvg-shift="" tvg-logo="https://assets.antenaplay.ro/2023/04/13/MrwirFrMppGIcWVNzlGK.png" radio="" group-title="antena", Antena Monden
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="102" tvg-id="antena-monden" tvg-name="antena-monden" tvg-logo="https://assets.antenaplay.ro/2023/04/13/MrwirFrMppGIcWVNzlGK.png" group-title="antena",Antena Monden
 https://tvit.leicaflorianrobert.dev/antena/antena-monden/stream.m3u8
-#EXTINF:-1 tvg-chno="900" tvg-id="tele-norba" tvg-name="Tele Norba" tvg-shift="" tvg-logo="https://portiamovalore.uniba.it/uploads/loghi/Logo%20telenorba_1579780216.png" radio="" group-title="regionali", Tele Norba
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+NetRange)
+#EXTINF:-1 tvg-chno="900" tvg-id="tele-norba" tvg-name="Tele Norba" tvg-logo="https://portiamovalore.uniba.it/uploads/loghi/Logo%20telenorba_1579780216.png" group-title="regionali",Tele Norba
 https://tvit.leicaflorianrobert.dev/regionali/tele-norba/stream.m3u8

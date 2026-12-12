@@ -6,7 +6,6 @@ import urllib.request
 from pathlib import Path
 
 SOURCE_URL = "https://tvit.leicaflorianrobert.dev/iptv/list.m3u"
-USER_AGENT = "HbbTV/1.6.1 (+NetRange)"
 OUTPUT_FILE = Path(__file__).resolve().parent / "list.m3u"
 
 
@@ -23,11 +22,13 @@ def main() -> None:
         match = re.match(r"^#EXTINF:(\d+)\s+(.*)$", line)
         if match:
             chno, rest = match.group(1), match.group(2)
+            # Rimuove attributi vuoti (es. tvg-shift="", radio="") che possono bloccare alcuni parser M3U
+            rest = re.sub(r'\s+(?:tvg-shift|radio)=""', "", rest)
+            rest = re.sub(r",\s+", ",", rest, count=1)
             if "tvg-chno=" not in rest:
                 out.append(f'#EXTINF:-1 tvg-chno="{chno}" {rest}')
             else:
                 out.append(f"#EXTINF:-1 {rest}")
-            out.append(f"#EXTVLCOPT:http-user-agent={USER_AGENT}")
             count += 1
         else:
             out.append(line)
