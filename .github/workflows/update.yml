@@ -20,14 +20,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate updated list.m3u
+      - name: Run converter unit tests
+        run: python -m unittest discover -s . -p "test_*.py" -v
+
+      - name: Generate updated playlists
         run: python update_m3u.py
+
+      - name: Validate generated playlists
+        run: python validate_m3u.py list.m3u simple.m3u
 
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add list.m3u
+          git add list.m3u simple.m3u
           if git diff --cached --quiet; then
             echo "Nessuna modifica alla lista."
           else
