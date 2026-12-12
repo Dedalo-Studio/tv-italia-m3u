@@ -1,0 +1,97 @@
+#EXTM3U
+#EXTINF:-1 tvg-chno="1",Rai 1
+https://tvit.leicaflorianrobert.dev/rai/rai-1/stream.m3u8
+#EXTINF:-1 tvg-chno="2",Rai 2
+https://tvit.leicaflorianrobert.dev/rai/rai-2/stream.m3u8
+#EXTINF:-1 tvg-chno="3",Rai 3
+https://tvit.leicaflorianrobert.dev/rai/rai-3/stream.m3u8
+#EXTINF:-1 tvg-chno="4",Rete 4
+https://tvit.leicaflorianrobert.dev/mediaset/rete-4/stream.m3u8
+#EXTINF:-1 tvg-chno="5",Canale 5
+https://tvit.leicaflorianrobert.dev/mediaset/canale-5/stream.m3u8
+#EXTINF:-1 tvg-chno="6",Italia 1
+https://tvit.leicaflorianrobert.dev/mediaset/italia-1/stream.m3u8
+#EXTINF:-1 tvg-chno="7",La7
+https://tvit.leicaflorianrobert.dev/la7/la7/stream.m3u8
+#EXTINF:-1 tvg-chno="8",TV8
+https://tvit.leicaflorianrobert.dev/sky/tv8/stream.m3u8
+#EXTINF:-1 tvg-chno="9",Nove
+https://tvit.leicaflorianrobert.dev/discovery/nove/stream.m3u8
+#EXTINF:-1 tvg-chno="20",Mediaset 20
+https://tvit.leicaflorianrobert.dev/mediaset/20/stream.m3u8
+#EXTINF:-1 tvg-chno="21",Rai 4
+https://tvit.leicaflorianrobert.dev/rai/rai-4/stream.m3u8
+#EXTINF:-1 tvg-chno="22",Iris
+https://tvit.leicaflorianrobert.dev/mediaset/iris/stream.m3u8
+#EXTINF:-1 tvg-chno="23",Rai 5
+https://tvit.leicaflorianrobert.dev/rai/rai-5/stream.m3u8
+#EXTINF:-1 tvg-chno="24",Rai Movie
+https://tvit.leicaflorianrobert.dev/rai/rai-movie/stream.m3u8
+#EXTINF:-1 tvg-chno="25",Rai Premium
+https://tvit.leicaflorianrobert.dev/rai/rai-premium/stream.m3u8
+#EXTINF:-1 tvg-chno="26",Cielo
+https://tvit.leicaflorianrobert.dev/sky/cielo/stream.m3u8
+#EXTINF:-1 tvg-chno="27",Twenty Seven
+https://tvit.leicaflorianrobert.dev/mediaset/twenty-seven/stream.m3u8
+#EXTINF:-1 tvg-chno="29",La7 Cinema
+https://tvit.leicaflorianrobert.dev/la7/la7-cinema/stream.m3u8
+#EXTINF:-1 tvg-chno="30",La 5
+https://tvit.leicaflorianrobert.dev/mediaset/la-5/stream.m3u8
+#EXTINF:-1 tvg-chno="31",Real Time
+https://tvit.leicaflorianrobert.dev/discovery/real-time/stream.m3u8
+#EXTINF:-1 tvg-chno="34",Cine34
+https://tvit.leicaflorianrobert.dev/mediaset/cine34/stream.m3u8
+#EXTINF:-1 tvg-chno="35",Focus
+https://tvit.leicaflorianrobert.dev/mediaset/focus/stream.m3u8
+#EXTINF:-1 tvg-chno="37",Warner TV
+https://tvit.leicaflorianrobert.dev/discovery/warner-tv/stream.m3u8
+#EXTINF:-1 tvg-chno="38",Giallo
+https://tvit.leicaflorianrobert.dev/discovery/giallo/stream.m3u8
+#EXTINF:-1 tvg-chno="39",Top Crime
+https://tvit.leicaflorianrobert.dev/mediaset/top-crime/stream.m3u8
+#EXTINF:-1 tvg-chno="40",Boing
+https://tvit.leicaflorianrobert.dev/mediaset/boing/stream.m3u8
+#EXTINF:-1 tvg-chno="41",K2
+https://tvit.leicaflorianrobert.dev/discovery/k2/stream.m3u8
+#EXTINF:-1 tvg-chno="42",Rai Gulp
+https://tvit.leicaflorianrobert.dev/rai/rai-gulp/stream.m3u8
+#EXTINF:-1 tvg-chno="43",Rai Yoyo
+https://tvit.leicaflorianrobert.dev/rai/rai-yoyo/stream.m3u8
+#EXTINF:-1 tvg-chno="44",Frisbee
+https://tvit.leicaflorianrobert.dev/discovery/frisbee/stream.m3u8
+#EXTINF:-1 tvg-chno="46",Cartoonito
+https://tvit.leicaflorianrobert.dev/mediaset/cartoonito/stream.m3u8
+#EXTINF:-1 tvg-chno="48",Rai News 24
+https://tvit.leicaflorianrobert.dev/rai/rainews24/stream.m3u8
+#EXTINF:-1 tvg-chno="49",Italia 2
+https://tvit.leicaflorianrobert.dev/mediaset/italia-2/stream.m3u8
+#EXTINF:-1 tvg-chno="51",Tgcom 24
+https://tvit.leicaflorianrobert.dev/mediaset/tgcom24/stream.m3u8
+#EXTINF:-1 tvg-chno="52",DMAX
+https://tvit.leicaflorianrobert.dev/discovery/dmax/stream.m3u8
+#EXTINF:-1 tvg-chno="54",Rai Storia
+https://tvit.leicaflorianrobert.dev/rai/rai-storia/stream.m3u8
+#EXTINF:-1 tvg-chno="55",Mediaset Extra
+https://tvit.leicaflorianrobert.dev/mediaset/mediaset-extra/stream.m3u8
+#EXTINF:-1 tvg-chno="57",Italiana
+https://tvit.leicaflorianrobert.dev/rai/italiana/stream.m3u8
+#EXTINF:-1 tvg-chno="58",Rai Sport
+https://tvit.leicaflorianrobert.dev/rai/rai-sport-hd/stream.m3u8
+#EXTINF:-1 tvg-chno="60",Sportitalia Solocalcio
+https://tvit.leicaflorianrobert.dev/sportitalia/sportitalia-solocalcio/stream.m3u8
+#EXTINF:-1 tvg-chno="60",Sportitalia
+https://tvit.leicaflorianrobert.dev/sportitalia/sportitalia/stream.m3u8
+#EXTINF:-1 tvg-chno="66",Radio 105
+https://tvit.leicaflorianrobert.dev/mediaset/radio-105/stream.m3u8
+#EXTINF:-1 tvg-chno="67",Radio 101
+https://tvit.leicaflorianrobert.dev/mediaset/r101/stream.m3u8
+#EXTINF:-1 tvg-chno="99",Pro TV
+https://tvit.leicaflorianrobert.dev/protv/protv/stream.m3u8
+#EXTINF:-1 tvg-chno="100",Antena 1
+https://tvit.leicaflorianrobert.dev/antena/antena1/stream.m3u8
+#EXTINF:-1 tvg-chno="101",Comedy Play
+https://tvit.leicaflorianrobert.dev/antena/comedy-play/stream.m3u8
+#EXTINF:-1 tvg-chno="102",Antena Monden
+https://tvit.leicaflorianrobert.dev/antena/antena-monden/stream.m3u8
+#EXTINF:-1 tvg-chno="900",Tele Norba
+https://tvit.leicaflorianrobert.dev/regionali/tele-norba/stream.m3u8
